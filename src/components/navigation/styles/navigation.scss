@@ -31,7 +31,7 @@
 		.navigation-list {	
 			&.navigation-list-horizontal {
 				@include mixins.flex-layout((align-items: center));
-				@include mixins.gap(theme.$spacing-x2);
+				gap: theme.$spacing-x2;
 			}
 			&.navigation-list-vertical {
 				.navigation-list-item {

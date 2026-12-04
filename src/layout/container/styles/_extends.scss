@@ -15,11 +15,11 @@
 		@include mixins.flex-layout((flex-flow: row nowrap));
 	}
 	%flex-align-content-center {
-		@include mixins.flex-parent(align-content, center);
+		align-content: center;
 	}
 	%flex-align-items-center {
-		@include mixins.flex-parent(align-items, center);
+		align-items: center;
 	}
 	%flex-justify-content-center {
-		@include mixins.flex-parent(justify-content, center);
+		justify-content: center;
 	}

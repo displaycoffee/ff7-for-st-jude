@@ -31,7 +31,7 @@
 				}
 			}
 			.colors-actions {
-				@include mixins.flex-parent(justify-content, space-between);
+				justify-content: space-between;
 				margin-top: theme.$spacing-x4;
 			}
 		}

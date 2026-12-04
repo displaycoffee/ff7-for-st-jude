@@ -67,7 +67,7 @@
 
 	button, .button {
 		@include mixins.flex-layout((display: inline-flex, flex-flow: row nowrap, align-items: center, justify-content: center));
-		@include mixins.gap(theme.$spacing-x1);
+		gap: theme.$spacing-x1;
 		border: 0;
 	}
 	.button {
@@ -162,7 +162,7 @@
 
 	.form-actions {
 		@include mixins.flex-layout((flex-flow: row wrap));
-		@include mixins.gap($forms-form-actions-spacing);
+		gap: $forms-form-actions-spacing;
 	}
 
 //// FORMS - FORM FIELD
@@ -183,17 +183,17 @@
 
 	.form-field {
 		@include mixins.flex-layout((flex-flow: row wrap));
-		@include mixins.gap($forms-form-field-spacing-half $forms-form-field-spacing);
+		gap: $forms-form-field-spacing-half $forms-form-field-spacing;
 		&:has(.input-color) {
 			.form-field-label {
-				@include mixins.flex;
+				flex: 1 1 0%;
 			}
 			.form-field-control {
-				@include mixins.flex(0 1 auto);
+				flex: 0 1 auto;
 			}
 		}
 		.form-field-label, .form-field-control {
-			@include mixins.flex(1 1 100%);
+			flex: 1 1 100%;
 			min-width: 1px;
 		}
 		.form-field-label {
@@ -211,13 +211,13 @@
 	@include mixins.respond($forms-form-field-bp) {
 		.form-field {
 			.form-field-label {
-				@include mixins.flex(0 1 auto);
+				flex: 0 1 auto;
 				@include mixins.if-exists((
 					width: $forms-form-field-label-width,
 				));
 			}
 			.form-field-control {
-				@include mixins.flex;
+				flex: 1 1 0%;
 			}
 		}
 	}

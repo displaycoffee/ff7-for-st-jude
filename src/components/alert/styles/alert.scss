@@ -23,20 +23,20 @@
 
 	.alert {
 		padding: $alert-spacing;
-		@include mixins.gap(calc($alert-spacing / 2));
+		gap: calc($alert-spacing / 2);
 		background-color: theme.$color-error-bg;
 		border: 1px solid theme.$color-error-border;
 		@include mixins.if-exists((
 			border-left-width: $alert-border-left-width,
 		));
 		@if $alert-border-radius != false {
-			@include mixins.border-radius($alert-border-radius)
+			border-radius: $alert-border-radius;
 		}
 		.alert-icon, .alert-message {
 			min-width: 1px;
 		}
 		.alert-icon {
-			@include mixins.flex(0 1 auto);
+			flex: 0 1 auto;
 			@include mixins.sizing($alert-icon-size, $alert-icon-size);
 			@if $alert-icon-vertical != false {
 				@include mixins.position($type: relative, $top: $alert-icon-vertical);
@@ -47,7 +47,7 @@
 			}
 		}
 		.alert-message {
-			@include mixins.flex;
+			flex: 1 1 0%;
 			@include mixins.if-exists((
 				color: $alert-color-01,
 			));
@@ -55,11 +55,8 @@
 				a, .a {
 					&, &:active, &:hover {
 						color: $alert-color-02;
-						&:not(:has(.button-label)) {
-							@include mixins.text-decoration-color($alert-color-02);
-						}
-						&:has(.button-label) .button-label {
-							@include mixins.text-decoration-color($alert-color-02);
+						&:not(:has(.button-label)), &:has(.button-label) .button-label {
+							text-decoration-color: $alert-color-02;
 						}
 					}
 				}

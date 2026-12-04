@@ -75,15 +75,16 @@
 	}
 	.gradient-section {
 		padding: theme.$spacing-x4;
-		@extend .gradient-background;		
-		@include mixins.border-radius(10px);
+		@extend .gradient-background;
+		&, &.inactive:after {
+			border-radius: 10px;
+		}
 		&.inactive {
 			position: relative;
 			&:after {
 				content: '';
 				display: block;
 				background-color: theme.$color-gradient-section-bg;
-				@include mixins.border-radius(10px);
 				@include mixins.position-fill(-3px);
 			}
 			.no-longer-active {

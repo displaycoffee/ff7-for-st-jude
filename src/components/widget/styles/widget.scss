@@ -16,14 +16,14 @@
 	// Style block
 
 	.widget {
-		@include mixins.gap(theme.$spacing-x8);
+		gap: theme.$spacing-x8;
 		font-size: $widget-font-size;
 		line-height: 1.5;
 		.widget-bold {
 			font-family: theme.$font-family-header;
 		}
 		.widget-column {
-			@include mixins.flex(0 0 auto);
+			flex: 0 0 auto;
 			min-width: 1px;
 			p {
 				margin: 0 0 theme.$spacing-x2 0;
@@ -40,7 +40,7 @@
 			}
 		}
 		.widget-level-bar {
-			@include mixins.flex(1 1 0%);
+			flex: 1 1 0%;
 			.level-bar {
 				display: block;
 				.level-bar-label {

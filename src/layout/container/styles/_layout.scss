@@ -53,12 +53,12 @@
 	}
 	.row-fit {
 		.column {	
-			@include mixins.flex;
+			flex: 1 1 0%;
 		}
 	}
 	.row-auto {
 		.column {	
-			@include mixins.flex(0 1 auto);
+			flex: 0 1 auto;
 		}
 	}
 	.row-wrap {
@@ -81,7 +81,7 @@
 	@each $row in $row-spacing {
 		$row-class: calc($row / 1px);
 		.row-spacing-#{$row-class} {
-			@include mixins.gap($row);
+			gap: $row;
 			@include mixins.respond(theme.$breakpoint-md) {
 				[class*='column-width-'] {
 					@include mixins.gap-width($row, 2);
