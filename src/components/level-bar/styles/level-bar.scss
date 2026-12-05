@@ -1,6 +1,6 @@
 // Local Sass modules
-@use '@displaycoffee/styles/functions';
-@use '@displaycoffee/styles/mixins';
+@use 'pkg:@displaycoffee/burmecia/functions';
+@use 'pkg:@displaycoffee/burmecia/mixins';
 @use '_core/styles/_theme';
 
 //// LEVEL BAR
@@ -13,11 +13,11 @@
 			min-width: 1px;
 		}
 		.level-bar-label {
-			@include mixins.flex(0 1 auto);
+			flex: 0 1 auto;
 			padding: 0 theme.$spacing-x2 0 0;
 		}
 		.level-bar-outof {
-			@include mixins.flex(1 1 0%);
+			flex: 1 1 0%;
 			@include mixins.sizing(100%, 20px);
 			max-width: 600px;
 			border: 2px solid theme.$color-border;
@@ -36,7 +36,7 @@
 				border: 2px solid theme.$color-level-bar-border;
 				border-top-width: 3px;
 				border-bottom-color: theme.$color-level-bar-border-bottom;
-				@include mixins.position($type: absolute, $left: 0, $top: 0);
+				@include mixins.position($left: 0, $top: 0);
 			}
 		}
 	}

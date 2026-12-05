@@ -1,6 +1,6 @@
 // Local Sass modules
-@use '@displaycoffee/styles/functions';
-@use '@displaycoffee/styles/mixins';
+@use 'pkg:@displaycoffee/burmecia/functions';
+@use 'pkg:@displaycoffee/burmecia/mixins';
 @use '_core/styles/_theme';
 
 //// BASE STYLES
@@ -53,9 +53,9 @@
 	}
 	.main {
 		.main-layout {
-			@include mixins.gap($container-main-spacing);
+			gap: $container-main-spacing;
 			.content, .sidebar {
-				@include mixins.flex(0 1 auto);
+				flex: 0 1 auto;
 				width: 100%;
 			}
 		}
@@ -64,7 +64,7 @@
 		.main {
 			.main-layout {
 				.content {
-					@include mixins.flex;
+					flex: 1 1 0%;
 					width: auto;
 				}
 				.sidebar {

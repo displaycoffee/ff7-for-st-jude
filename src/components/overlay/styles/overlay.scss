@@ -1,6 +1,6 @@
 // Local Sass modules
-@use '@displaycoffee/styles/functions';
-@use '@displaycoffee/styles/mixins';
+@use 'pkg:@displaycoffee/burmecia/functions';
+@use 'pkg:@displaycoffee/burmecia/mixins';
 @use '_core/styles/_theme';
 
 //// OVERLAY
@@ -38,7 +38,7 @@
 		--overlay-easing-open: ease-in-out;
 		--overlay-opacity-closed: 0;
 		--overlay-transform-closed: none;
-		@include mixins.transition($overlay-transition-closed);
+		transition: $overlay-transition-closed;
 		transition-behavior: allow-discrete;
 		padding: 0;
 		border: 0;
@@ -50,7 +50,7 @@
 		opacity: var(--overlay-opacity-closed);
 		transform: var(--overlay-transform-closed);
 		&::backdrop {
-			@include mixins.transition($overlay-transition-backdrop);
+			transition: $overlay-transition-backdrop;
 			transition-behavior: allow-discrete;
 			background-color: $overlay-color-01;
 			opacity: 0;
@@ -59,7 +59,7 @@
 			cursor: pointer;
 		}
 		&[open] {
-			@include mixins.transition($overlay-transition-open);
+			transition: $overlay-transition-open;
 			transition-behavior: allow-discrete;
 			opacity: 1;
 			transform: none;

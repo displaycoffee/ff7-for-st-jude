@@ -1,6 +1,6 @@
 // Local Sass modules
-@use '@displaycoffee/styles/functions';
-@use '@displaycoffee/styles/mixins';
+@use 'pkg:@displaycoffee/burmecia/functions';
+@use 'pkg:@displaycoffee/burmecia/mixins';
 @use '_core/styles/_theme';
 
 //// INDEX
@@ -17,11 +17,11 @@
 			min-width: 1px;
 		}
 		strong {
-			@include mixins.flex(0 1 auto);
+			flex: 0 1 auto;
 			padding: 0 theme.$spacing-x2 0 0;
 		}
 		.level-bar {
-			@include mixins.flex(1 1 0%);
+			flex: 1 1 0%;
 		}
 	}
 	.section-supporting-campaigns {
@@ -36,7 +36,7 @@
 							content: '';
 							display: block;
 							@include mixins.sizing(50px, 50px);
-							@include mixins.position($type: absolute, $top: 5px, $left: 0);
+							@include mixins.position($top: 5px, $left: 0);
 							background-repeat: no-repeat;
 							background-position: center center;
 							background-size: contain;
@@ -59,13 +59,13 @@
 		position: relative;
 		.previous-sort {
 			@include mixins.flex-layout((flex-flow: row wrap, align-items: center));
-			@include mixins.gap(theme.$spacing-x4);
+			gap: theme.$spacing-x4;
 			margin: 0 0 theme.$spacing-x6 0;
 			.button-unstyled {
-				@include mixins.gap(theme.$spacing-x2);
+				gap: theme.$spacing-x2;
 				&.button-ascending {
 					.icon {
-						@include mixins.transform(rotate(180deg));
+						transform: rotate(180deg);
 					}
 				}
 				&:not(.button-active) {
@@ -79,7 +79,7 @@
 				}
 				.icon {
 					@include mixins.position($type: relative, $top: -1px);
-					@include mixins.transition(transform 0.3s ease);
+					transition: transform 0.3s ease;
 				}
 			}
 		}
@@ -87,7 +87,7 @@
 	@include mixins.respond(theme.$breakpoint-lg - 108) {
 		.section-previous-campaigns {
 			.previous-sort {
-				@include mixins.position($type: absolute, $top: 6px, $right: 0);
+				@include mixins.position($top: 6px, $right: 0);
 			}
 		}
 	}

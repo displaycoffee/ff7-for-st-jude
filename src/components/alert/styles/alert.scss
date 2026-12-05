@@ -1,6 +1,6 @@
 // Local Sass modules
-@use '@displaycoffee/styles/functions';
-@use '@displaycoffee/styles/mixins';
+@use 'pkg:@displaycoffee/burmecia/functions';
+@use 'pkg:@displaycoffee/burmecia/mixins';
 @use '_core/styles/_theme';
 
 //// ALERT
@@ -15,7 +15,7 @@
 	
 	$alert-spacing: theme.$spacing-x4; // spacing for alert
 	$alert-border-left-width: 5px; // make left border larger
-	$alert-border-radius: false; // alert border radius
+	$alert-border-radius: null; // alert border radius
 	$alert-icon-size: theme.$icon-xl; // size of icon
 	$alert-icon-vertical: 1px; // top vertical alignment of icon
 
@@ -23,22 +23,18 @@
 
 	.alert {
 		padding: $alert-spacing;
-		@include mixins.gap(calc($alert-spacing / 2));
+		gap: calc($alert-spacing / 2);
 		background-color: theme.$color-error-bg;
 		border: 1px solid theme.$color-error-border;
-		@include mixins.if-exists((
-			border-left-width: $alert-border-left-width,
-		));
-		@if $alert-border-radius != false {
-			@include mixins.border-radius($alert-border-radius)
-		}
+		border-left-width: $alert-border-left-width;
+		border-radius: $alert-border-radius;
 		.alert-icon, .alert-message {
 			min-width: 1px;
 		}
 		.alert-icon {
-			@include mixins.flex(0 1 auto);
+			flex: 0 1 auto;
 			@include mixins.sizing($alert-icon-size, $alert-icon-size);
-			@if $alert-icon-vertical != false {
+			@if $alert-icon-vertical {
 				@include mixins.position($type: relative, $top: $alert-icon-vertical);
 			}
 			color: theme.$color-error-border;
@@ -47,19 +43,14 @@
 			}
 		}
 		.alert-message {
-			@include mixins.flex;
-			@include mixins.if-exists((
-				color: $alert-color-01,
-			));
-			@if $alert-color-02 != false {
+			flex: 1 1 0%;
+			color: $alert-color-01;
+			@if $alert-color-02 {
 				a, .a {
 					&, &:active, &:hover {
 						color: $alert-color-02;
-						&:not(:has(.button-label)) {
-							@include mixins.text-decoration-color($alert-color-02);
-						}
-						&:has(.button-label) .button-label {
-							@include mixins.text-decoration-color($alert-color-02);
+						&:not(:has(.button-label)), &:has(.button-label) .button-label {
+							text-decoration-color: $alert-color-02;
 						}
 					}
 				}

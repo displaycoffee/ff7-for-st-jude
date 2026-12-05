@@ -5,7 +5,7 @@ import './styles/container-overlay.scss';
 import { Outlet } from '@tanstack/react-router';
 
 /* Scripts */
-import { useBodyClass } from '@displaycoffee/scripts/hooks-tanstack';
+import { useBodyClass } from '@displaycoffee/burmecia/hooks';
 
 /* Components */
 import { Colors } from '@/components/colors/Colors';

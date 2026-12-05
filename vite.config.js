@@ -1,4 +1,5 @@
 /* Packages */
+import { NodePackageImporter } from 'sass';
 import { fileURLToPath } from 'url';
 import { defineConfig } from 'vite';
 
@@ -26,6 +27,7 @@ export default defineConfig({
 		preprocessorOptions: {
 			scss: {
 				loadPaths: [fileURLToPath(new URL('./src', import.meta.url))], // Lets Sass @use files from src without relative paths, e.g. @use '_core/styles/_theme'
+				importers: [new NodePackageImporter()], // Resolves pkg: URLs from package exports, e.g. @use 'pkg:@displaycoffee/burmecia/mixins'
 			},
 		},
 	},

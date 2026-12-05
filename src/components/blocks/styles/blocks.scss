@@ -1,6 +1,6 @@
 // Local Sass modules
-@use '@displaycoffee/styles/functions';
-@use '@displaycoffee/styles/mixins';
+@use 'pkg:@displaycoffee/burmecia/functions';
+@use 'pkg:@displaycoffee/burmecia/mixins';
 @use '_core/styles/_theme';
 
 //// BLOCKS - LIST
@@ -23,7 +23,7 @@
 			padding: 0 0 0 $blocks-list-spacing;
 			&:before {
 				display: block;
-				@include mixins.position($type: absolute, $left: 0);
+				@include mixins.position($left: 0);
 			}
 			&:last-child, ul, ol {
 				margin-bottom: 0;
@@ -68,11 +68,11 @@
 	.section {
 		margin: 0 0 theme.$spacing-x8 0;
 		opacity: 0;
-		@include mixins.transform(translateY(30px));
-		@include mixins.transition($blocks-section-transition);
+		transform: translateY(30px);
+		transition: $blocks-section-transition;
 		&.section-visible {
 			opacity: 1;
-			@include mixins.transform(translateY(0));
+			transform: translateY(0);
 		}
 		.gradient-section {
 			height: 100%;
@@ -88,7 +88,7 @@
 		}
 		@media (prefers-reduced-motion: reduce) {
 			opacity: 1;
-			@include mixins.transform(none);
+			transform: none;
 			transition: none;
 		}
 	}
@@ -101,7 +101,7 @@
 	.row {
 		.column-skeleton {
 			opacity: 1;
-			@include mixins.transition(opacity 0.3s ease);
+			transition: opacity 0.3s ease;
 			p, .p {
 				background-color: theme.$color-skeleton;
 				width: 80%;

@@ -1,6 +1,6 @@
 // Local Sass modules
-@use '@displaycoffee/styles/functions';
-@use '@displaycoffee/styles/mixins';
+@use 'pkg:@displaycoffee/burmecia/functions';
+@use 'pkg:@displaycoffee/burmecia/mixins';
 @use '_core/styles/_theme';
 
 //// OVERLAY
@@ -25,7 +25,7 @@
 	.overlay-streams {
 		display: grid;
 		grid-template-columns: repeat(3, 1fr);
-		@include mixins.gap($overlay-spacing);
+		gap: $overlay-spacing;
 		.overlay-stream {
 			margin: 0;
 			min-width: 1px;
@@ -33,7 +33,7 @@
 		.overlay-stream-frame {
 			aspect-ratio: 16 / 9;
 			overflow: hidden;
-			@include mixins.border-radius(10px);
+			border-radius: 10px;
 		}
 		.overlay-stream-label {
 			min-height: 1.5em;

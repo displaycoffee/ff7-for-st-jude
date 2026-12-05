@@ -1,6 +1,6 @@
 // Local Sass modules
-@use '@displaycoffee/styles/functions';
-@use '@displaycoffee/styles/mixins';
+@use 'pkg:@displaycoffee/burmecia/functions';
+@use 'pkg:@displaycoffee/burmecia/mixins';
 @use '_core/styles/_theme';
 
 //// ICONS
@@ -10,7 +10,7 @@
 
 	.icon {
 		@include mixins.flex-layout((display: inline-flex, flex-flow: column nowrap, justify-content: center, align-items: center));
-		@include mixins.flex(0 0 auto);
+		flex: 0 0 auto;
 		font-family: theme.$font-family-body;
 		font-size: theme.$icon-md;
 		line-height: theme.$icon-md;
@@ -59,11 +59,11 @@
 	}
 	.icon-angle-up:before {
 		left: 1px;
-		@include mixins.transform(rotate(-90deg));
+		transform: rotate(-90deg);
 	}
 	.icon-angle-down:before {
 		left: -1px;
-		@include mixins.transform(rotate(90deg));
+		transform: rotate(90deg);
 	}
 	.icon-x:before {
 		content: '\0000d7';

@@ -1,6 +1,6 @@
 // Local Sass modules
-@use '@displaycoffee/styles/functions';
-@use '@displaycoffee/styles/mixins';
+@use 'pkg:@displaycoffee/burmecia/functions';
+@use 'pkg:@displaycoffee/burmecia/mixins';
 @use '_core/styles/_theme';
 
 //// COLORS
@@ -31,7 +31,7 @@
 				}
 			}
 			.colors-actions {
-				@include mixins.flex-parent(justify-content, space-between);
+				justify-content: space-between;
 				margin-top: theme.$spacing-x4;
 			}
 		}
