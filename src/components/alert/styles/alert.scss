@@ -15,7 +15,7 @@
 	
 	$alert-spacing: theme.$spacing-x4; // spacing for alert
 	$alert-border-left-width: 5px; // make left border larger
-	$alert-border-radius: false; // alert border radius
+	$alert-border-radius: null; // alert border radius
 	$alert-icon-size: theme.$icon-xl; // size of icon
 	$alert-icon-vertical: 1px; // top vertical alignment of icon
 
@@ -26,19 +26,15 @@
 		gap: calc($alert-spacing / 2);
 		background-color: theme.$color-error-bg;
 		border: 1px solid theme.$color-error-border;
-		@include mixins.if-exists((
-			border-left-width: $alert-border-left-width,
-		));
-		@if $alert-border-radius != false {
-			border-radius: $alert-border-radius;
-		}
+		border-left-width: $alert-border-left-width;
+		border-radius: $alert-border-radius;
 		.alert-icon, .alert-message {
 			min-width: 1px;
 		}
 		.alert-icon {
 			flex: 0 1 auto;
 			@include mixins.sizing($alert-icon-size, $alert-icon-size);
-			@if $alert-icon-vertical != false {
+			@if $alert-icon-vertical {
 				@include mixins.position($type: relative, $top: $alert-icon-vertical);
 			}
 			color: theme.$color-error-border;
@@ -48,10 +44,8 @@
 		}
 		.alert-message {
 			flex: 1 1 0%;
-			@include mixins.if-exists((
-				color: $alert-color-01,
-			));
-			@if $alert-color-02 != false {
+			color: $alert-color-01;
+			@if $alert-color-02 {
 				a, .a {
 					&, &:active, &:hover {
 						color: $alert-color-02;

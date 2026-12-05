@@ -36,7 +36,7 @@
 				border: 2px solid theme.$color-level-bar-border;
 				border-top-width: 3px;
 				border-bottom-color: theme.$color-level-bar-border-bottom;
-				@include mixins.position($type: absolute, $left: 0, $top: 0);
+				@include mixins.position($left: 0, $top: 0);
 			}
 		}
 	}

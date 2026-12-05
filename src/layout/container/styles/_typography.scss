@@ -67,7 +67,7 @@
 
 	@mixin link-default {
 		@if $link-has-underline-offset == true {
-			@if $link-has-underline == true and theme.$color-link-underline != false {
+			@if $link-has-underline == true and theme.$color-link-underline {
 				@include mixins.text-decoration(1px, 5px, theme.$color-link-underline);
 			} @else {
 				text-decoration: none;
@@ -79,7 +79,7 @@
 	}
 	@mixin link-hover {
 		@if $link-has-underline-offset == true {
-			@if $link-has-underline-hover == true and theme.$color-link-underline-hover != false {
+			@if $link-has-underline-hover == true and theme.$color-link-underline-hover {
 				@include mixins.text-decoration(1px, 5px, theme.$color-link-underline-hover);
 			} @else {
 				text-decoration: none;
@@ -128,10 +128,8 @@
 	h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
 		font-family: theme.$font-family-header;
 		font-weight: theme.$font-weight-header;
-		@include mixins.if-exists((
-			font-style: theme.$font-style-header,
-			text-transform: theme.$font-transform-header
-		));
+		font-style: theme.$font-style-header;
+		text-transform: theme.$font-transform-header;
 		color: theme.$color-header;
 		line-height: 2.2;
 		a, .a {

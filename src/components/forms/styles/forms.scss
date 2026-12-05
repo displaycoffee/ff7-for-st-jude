@@ -72,10 +72,8 @@
 	}
 	.button {
 		max-width: 100%;
-		@include mixins.if-exists((
-			padding: $forms-button-spacing,
-		));
-		@if $forms-button-border-width != false {
+		padding: $forms-button-spacing;
+		@if $forms-button-border-width {
 			border: $forms-button-border-width solid transparent;
 		}
 		height: $forms-button-height;
@@ -87,45 +85,33 @@
 		}
 	}
 	.button-primary {
-		@include mixins.if-exists((
-			background-color: $forms-button-color-01,
-			border-color: $forms-button-color-02,
-			color: $forms-button-color-03,
-		));
+		background-color: $forms-button-color-01;
+		border-color: $forms-button-color-02;
+		color: $forms-button-color-03;
 		&:hover {
-			@include mixins.if-exists((
-				background-color: $forms-button-color-04,
-				border-color: $forms-button-color-05,
-				color: $forms-button-color-06,
-			));
+			background-color: $forms-button-color-04;
+			border-color: $forms-button-color-05;
+			color: $forms-button-color-06;
 		}
 	}
 	.button-secondary {
-		@include mixins.if-exists((
-			background-color: $forms-button-color-07,
-			border-color: $forms-button-color-08,
-			color: $forms-button-color-09,
-		));
+		background-color: $forms-button-color-07;
+		border-color: $forms-button-color-08;
+		color: $forms-button-color-09;
 		&:hover {
-			@include mixins.if-exists((
-				background-color: $forms-button-color-10,
-				border-color: $forms-button-color-11,
-				color: $forms-button-color-12,
-			));
+			background-color: $forms-button-color-10;
+			border-color: $forms-button-color-11;
+			color: $forms-button-color-12;
 		}
 	}
 	.button-tertiary {
-		@include mixins.if-exists((
-			background-color: $forms-button-color-13,
-			border-color: $forms-button-color-14,
-			color: $forms-button-color-15,
-		));
+		background-color: $forms-button-color-13;
+		border-color: $forms-button-color-14;
+		color: $forms-button-color-15;
 		&:hover {
-			@include mixins.if-exists((
-				background-color: $forms-button-color-16,
-				border-color: $forms-button-color-17,
-				color: $forms-button-color-18,
-			));
+			background-color: $forms-button-color-16;
+			border-color: $forms-button-color-17;
+			color: $forms-button-color-18;
 		}
 	}
 	.button-unstyled {
@@ -212,9 +198,7 @@
 		.form-field {
 			.form-field-label {
 				flex: 0 1 auto;
-				@include mixins.if-exists((
-					width: $forms-form-field-label-width,
-				));
+				width: $forms-form-field-label-width;
 			}
 			.form-field-control {
 				flex: 1 1 0%;
@@ -238,7 +222,7 @@
 			padding-right: calc(theme.$spacing-x4 + theme.$icon-sm);
 		}
 		.button-close {
-			@include mixins.position($type: absolute, $top: 0, $bottom: 0, $right: $forms-close-spacing);
+			@include mixins.position($top: 0, $bottom: 0, $right: $forms-close-spacing);
 			margin: auto 0;
 			visibility: hidden;
 			&.button-active {
@@ -273,27 +257,21 @@
 
 	.input-freeform {
 		@include mixins.sizing(100%, $forms-input-height);
-		@include mixins.if-exists((
-			padding: $forms-input-spacing,
-			background-color: $forms-input-color-01,
-			color: $forms-input-color-03,
-		));
-		@if $forms-input-border-width != false and $forms-input-color-02 != false {
+		padding: $forms-input-spacing;
+		background-color: $forms-input-color-01;
+		color: $forms-input-color-03;
+		@if $forms-input-border-width and $forms-input-color-02 {
 			border: $forms-input-border-width solid $forms-input-color-02;
 		}
-		@if $forms-input-color-03 != false {
+		@if $forms-input-color-03 {
 			@include mixins.placeholder {
 				color: color-mix(in srgb, #{$forms-input-color-03} 50%, transparent);
 			}
 		}
 	}
 	.input-color {
-		@if $forms-input-color-type-size != false {
-			@include mixins.sizing($forms-input-color-type-size, $forms-input-color-type-size);
-		}
-		@include mixins.if-exists((
-			background-color: $forms-input-color-01,
-		));
+		@include mixins.sizing($forms-input-color-type-size, $forms-input-color-type-size);
+		background-color: $forms-input-color-01;
 		border: 0;
 	}
 
@@ -311,8 +289,6 @@
 	// Style block
 
 	.form-required {
-		@include mixins.if-exists((
-			color: $forms-required-color-01,
-			padding: $forms-required-spacing,
-		));
+		color: $forms-required-color-01;
+		padding: $forms-required-spacing;
 	}

@@ -85,7 +85,7 @@
 				content: '';
 				display: block;
 				background-color: theme.$color-gradient-section-bg;
-				@include mixins.position-fill(-3px);
+				@include mixins.position-fill($margin: -3px);
 			}
 			.no-longer-active {
 				position: relative;

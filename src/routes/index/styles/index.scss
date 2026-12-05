@@ -36,7 +36,7 @@
 							content: '';
 							display: block;
 							@include mixins.sizing(50px, 50px);
-							@include mixins.position($type: absolute, $top: 5px, $left: 0);
+							@include mixins.position($top: 5px, $left: 0);
 							background-repeat: no-repeat;
 							background-position: center center;
 							background-size: contain;
@@ -87,7 +87,7 @@
 	@include mixins.respond(theme.$breakpoint-lg - 108) {
 		.section-previous-campaigns {
 			.previous-sort {
-				@include mixins.position($type: absolute, $top: 6px, $right: 0);
+				@include mixins.position($top: 6px, $right: 0);
 			}
 		}
 	}
