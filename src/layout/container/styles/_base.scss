@@ -1,6 +1,6 @@
 // Local Sass modules
-@use '@displaycoffee/styles/functions';
-@use '@displaycoffee/styles/mixins';
+@use 'pkg:@displaycoffee/burmecia/functions';
+@use 'pkg:@displaycoffee/burmecia/mixins';
 @use '_core/styles/_theme';
 
 //// ELEMENTS

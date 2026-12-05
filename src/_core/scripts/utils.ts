@@ -1,5 +1,5 @@
 /* Packages */
-import { utils as utilsShared, utilsBrowser as utilsBrowserShared } from '@displaycoffee/scripts/utils';
+import { utils as utilsShared, utilsBrowser as utilsBrowserShared } from '@displaycoffee/burmecia/utils';
 
 /* Create Intl.NumberFormat instance for utils.formatCurrency function */
 const formatter = new Intl.NumberFormat('en-US', {
@@ -9,7 +9,7 @@ const formatter = new Intl.NumberFormat('en-US', {
 	currency: 'USD',
 });
 
-/* Utils from @displaycoffee/scripts, plus any custom scripts for this project */
+/* Utils from @displaycoffee/burmecia (common), plus any custom scripts for this project */
 export const utils: UtilsType = {
 	...utilsShared,
 	checkAmount: (number?: number) => {

@@ -6,7 +6,7 @@ import { useEffect, useRef, useState } from 'react';
 
 /* Scripts */
 import type { SlideoutProps, SlideoutTouchType, SlideoutTouchRefType } from './scripts/slideout-types';
-import { useFormattedId } from '@displaycoffee/scripts/hooks';
+import { useFormattedId } from '@displaycoffee/burmecia/hooks';
 import { useAppContext } from '@/context/scripts/context-hooks';
 import { slideout } from './scripts/slideout';
 
