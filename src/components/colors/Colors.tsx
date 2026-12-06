@@ -11,6 +11,7 @@ import { colors as colorsUtils } from './scripts/colors';
 
 /* Components */
 import { Button, Form, FormActions, Input } from '@/components/forms/Forms';
+import { Icon } from '@/components/icons/Icons';
 import { Overlay } from '@/components/overlay/Overlay';
 
 export const Colors = (props: ColorsProps) => {
@@ -113,12 +114,14 @@ export const Colors = (props: ColorsProps) => {
 
 							<Button
 								className={'colors-buttons'}
-								label={'x Close'}
+								label={'Close'}
 								variant={'link'}
 								aria-label={'Close Colors Button'}
 								onClick={() => setIsColorsOpen(false)}
 								data-autofocus
-							/>
+							>
+								<Icon name={'close'} />
+							</Button>
 						</FormActions>
 					</Form>
 				</div>

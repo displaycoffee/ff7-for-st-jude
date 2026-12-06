@@ -35,7 +35,7 @@
 						&:before {
 							content: '';
 							display: block;
-							@include mixins.sizing(50px, 50px);
+							@include mixins.sizing(50px);
 							@include mixins.position($top: 5px, $left: 0);
 							background-repeat: no-repeat;
 							background-position: center center;
@@ -64,19 +64,18 @@
 			.button-unstyled {
 				gap: theme.$spacing-x2;
 				&.button-ascending {
-					.icon {
+					.icon-wrapper {
 						transform: rotate(180deg);
 					}
 				}
 				&:not(.button-active) {
 					text-decoration: none;
-					.icon {
+					.icon-wrapper {
 						opacity: 0;
 						visibility: hidden;
 					}
 				}
-				.icon {
-					@include mixins.position($type: relative, $top: -1px);
+				.icon-wrapper {
 					transition: transform 0.3s ease;
 				}
 			}

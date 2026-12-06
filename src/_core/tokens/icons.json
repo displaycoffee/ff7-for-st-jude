@@ -1,10 +1,11 @@
 {
 	"icon": {
 		"$type": "dimension",
+		"xs": { "$value": "8px" },
 		"sm": { "$value": "14px" },
 		"md": { "$value": "16px" },
-		"lg": { "$value": "18px" },
-		"xl": { "$value": "20px" },
-		"2xl": { "$value": "24px" }
+		"lg": { "$value": "20px" },
+		"xl": { "$value": "32px" },
+		"2xl": { "$value": "48px" }
 	}
 }
