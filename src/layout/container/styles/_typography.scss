@@ -63,9 +63,11 @@
 	$link-has-underline-offset: true; // decorate link underline
 	$link-transition: color theme.$duration-base ease-in-out, text-decoration-color theme.$duration-base ease-in-out; // value for link transition
 
-	// Link mixin
+	// Style block
 
-	@mixin link-default {
+	a, .a {
+		color: theme.$color-link;
+		transition: $link-transition;
 		@if $link-has-underline-offset == true {
 			@if $link-has-underline == true and theme.$color-link-underline {
 				@include mixins.text-decoration(1px, 5px, theme.$color-link-underline);
@@ -76,49 +78,25 @@
 			$decoration: if(sass($link-has-underline == true): underline; else: none);
 			text-decoration: $decoration;
 		}
-	}
-	@mixin link-hover {
-		@if $link-has-underline-offset == true {
-			@if $link-has-underline-hover == true and theme.$color-link-underline-hover {
-				@include mixins.text-decoration(1px, 5px, theme.$color-link-underline-hover);
+		&:active, &:hover {
+			color: theme.$color-link-hover;
+			@if $link-has-underline-offset == true {
+				@if $link-has-underline-hover == true and theme.$color-link-underline-hover {
+					@include mixins.text-decoration(1px, 5px, theme.$color-link-underline-hover);
+				} @else {
+					text-decoration: none;
+				}
 			} @else {
+				$decoration: if(sass($link-has-underline-hover == true): underline; else: none);
+				text-decoration: $decoration;
+			}
+		}
+		&.no-decoration {
+			&, &:active, &:hover {
 				text-decoration: none;
 			}
-		} @else {
-			$decoration: if(sass($link-has-underline-hover == true): underline; else: none);
-			text-decoration: $decoration;
 		}
 	}
-
-	// Style block
-
-	a, .a {
-		& {
-			color: theme.$color-link;
-			transition: $link-transition;
-			&:active, &:hover {
-				color: theme.$color-link-hover;
-			}
-		}
-		&:not(.no-decoration) {
-			&:not(:has(.button-label)) {
-				@include link-default;
-				&:active, &:hover {
-					@include link-hover;
-				}
-			}
-			&:has(.button-label) {
-				.button-label {
-					@include link-default;
-				}
-				&:active, &:hover {
-					.button-label {
-						@include link-hover;
-					}
-				}
-			}
-		}
-	}	
 
 //// HEADERS
 //// --------------------------------------------------------------------------
@@ -137,12 +115,8 @@
 			&:active, &:hover {
 				color: theme.$color-link;
 			}
-			&:not(.no-decoration) {
-				&:not(:has(.button-label)) {
-					&, &:active, &:hover {
-						text-decoration-thickness: 3px;
-					}
-				}
+			&, &:active, &:hover {
+				text-decoration-thickness: 3px;
 			}
 		}
 	}

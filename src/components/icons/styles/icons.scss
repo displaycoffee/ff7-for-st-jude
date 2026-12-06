@@ -9,18 +9,18 @@
 	// Style block
 
 	.icon {
-		@include mixins.flex-layout((display: inline-flex, flex-flow: column nowrap, justify-content: center, align-items: center));
 		flex: 0 0 auto;
 		font-family: theme.$font-family-body;
 		font-size: theme.$icon-md;
 		line-height: theme.$icon-md;
+		vertical-align: middle;
+		text-align: center;
 		&, &:before {
+			display: inline-block;
 			@include mixins.sizing(auto, auto);
 		}
 		&:before {
 			position: relative;
-			display: block;
-			margin: auto;
 			padding: 0;
 			max-width: 100%;
 			max-height: 100%;

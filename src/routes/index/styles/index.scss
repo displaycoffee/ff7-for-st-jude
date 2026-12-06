@@ -69,9 +69,7 @@
 					}
 				}
 				&:not(.button-active) {
-					.button-label {
-						text-decoration: none;
-					}
+					text-decoration: none;
 					.icon {
 						opacity: 0;
 						visibility: hidden;

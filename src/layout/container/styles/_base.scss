@@ -27,12 +27,7 @@
 			padding: $base-elements-body-spacing-vertical $base-elements-body-spacing-horizontal;
 		}
 	}
-	p, h1, h2, h3, h4, h5, h6, .margin-trim > div, .margin-trim > section {
-		margin: 0 0 $base-elements-spacing 0;
-	}
-	.margin-trim > *:last-child {
-		margin-bottom: 0;
-	}
+	@include mixins.margin-trim($spacing: $base-elements-spacing);
 	a, button, .pointer {		
 		cursor: url('/assets/images/theme/hand-cursor-up.svg') 8 8, pointer;
 	}
