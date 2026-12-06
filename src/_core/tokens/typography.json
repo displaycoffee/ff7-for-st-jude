@@ -5,8 +5,8 @@
 			"header": { "$value": "Fallback Header", "$extensions": { "sass": false } }
 		},
 		"size": {
-			"body": { "$value": "135%", "$extensions": { "sass": false } },
-			"header": { "$value": "135%", "$extensions": { "sass": false } }
+			"body": { "$value": "134%", "$extensions": { "sass": false } },
+			"header": { "$value": "150%", "$extensions": { "sass": false } }
 		},
 		"src": {
 			"body": { "$value": "local('Courier New')", "$extensions": { "sass": false } },

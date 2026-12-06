@@ -125,8 +125,8 @@
 	"fallback": {
 		"name-body": "Fallback",
 		"name-header": "Fallback Header",
-		"size-body": "135%",
-		"size-header": "135%",
+		"size-body": "134%",
+		"size-header": "150%",
 		"src-body": "local('Courier New')",
 		"src-header": "local('Courier New Bold'), local('Courier New')"
 	},
