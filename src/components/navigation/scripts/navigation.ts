@@ -12,6 +12,7 @@ export const navigationHeader: NavigationMapType = {
 		label: 'Signup Sheet',
 		isRoute: false,
 		url: '//docs.google.com/spreadsheets/d/1akF7X7c78D3lgtaUNT1Hontkgiqge4FzcpySVmVX4Mk/edit?gid=0#gid=0',
+		showInNav: false,
 	}),
 	...create({ key: 'dashboard', label: 'Dashboard' }),
 	...create({ key: 'donations', label: 'Donations' }),

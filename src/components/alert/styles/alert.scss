@@ -49,9 +49,7 @@
 				a, .a {
 					&, &:active, &:hover {
 						color: $alert-color-02;
-						&:not(:has(.button-label)), &:has(.button-label) .button-label {
-							text-decoration-color: $alert-color-02;
-						}
+						text-decoration-color: $alert-color-02;
 					}
 				}
 			}
