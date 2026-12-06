@@ -20,6 +20,7 @@ import { blocks } from './scripts/blocks';
 
 /* Components */
 import { ButtonScroll } from '@/components/forms/Forms';
+import { Icon } from '@/components/icons/Icons';
 
 export const LinkExternal = (props: LinkExternalProps) => {
 	const { children, className, href, ...rest } = props;
@@ -70,7 +71,9 @@ export const Section = (props: SectionProps) => {
 
 			{hasScroll ? (
 				<div className="section-button">
-					<ButtonScroll target={target} label={'^ Back to top'} aria-label={'Back to Top Button'} />
+					<ButtonScroll target={target} label={'Back to top'} aria-label={'Back to Top Button'}>
+						<Icon name={'angle-up'} />
+					</ButtonScroll>
 				</div>
 			) : null}
 		</section>

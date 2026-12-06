@@ -1,6 +1,7 @@
 /* Type definitions */
 type Icons = {
-	name: string;
+	isBold?: boolean;
+	name: IconNameType;
 	size?: string;
 };
 

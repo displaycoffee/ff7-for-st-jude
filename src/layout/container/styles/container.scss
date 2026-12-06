@@ -30,7 +30,7 @@
 		z-index: 9999;
 		&:focus {
 			@include mixins.position($type: fixed, $top: theme.$spacing-x4, $left: theme.$spacing-x4);
-			@include mixins.sizing(auto, auto);
+			@include mixins.sizing(auto);
 			margin: 0;
 			padding: theme.$spacing-x2 theme.$spacing-x4;
 			overflow: visible;

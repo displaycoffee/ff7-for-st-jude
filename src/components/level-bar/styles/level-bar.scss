@@ -26,7 +26,7 @@
 			position: relative;
 			overflow: hidden;
 			.level-bar-progress, .level-bar-shadow {
-				@include mixins.sizing(100%, 100%);
+				@include mixins.sizing(100%);
 			}
 			.level-bar-progress {
 				background-color: theme.$color-level-bar-inner-x1;

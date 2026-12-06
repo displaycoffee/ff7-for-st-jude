@@ -91,11 +91,12 @@
 		"src-favicon-512": "/favicon-512x512.png"
 	},
 	"icon": {
+		"xs": "8px",
 		"sm": "14px",
 		"md": "16px",
-		"lg": "18px",
-		"xl": "20px",
-		"2xl": "24px"
+		"lg": "20px",
+		"xl": "32px",
+		"2xl": "48px"
 	},
 	"container": {
 		"width": "1600px"
@@ -130,16 +131,16 @@
 		"src-header": "local('Courier New Bold'), local('Courier New')"
 	},
 	"font": {
-		"family-body": "'Dogica Pixel', 'Fallback', monospace",
-		"family-header": "'Dogica Pixel Bold', 'Fallback Header', monospace",
-		"name-body": "Dogica Pixel",
-		"name-header": "Dogica Pixel Bold",
-		"path-body": "/assets/fonts/dogica-pixel",
-		"path-header": "/assets/fonts/dogica-pixel",
+		"family-body": "'Pixel Operator 8', 'Fallback', monospace",
+		"family-header": "'Pixel Operator 8 Bold', 'Fallback Header', monospace",
+		"name-body": "Pixel Operator 8",
+		"name-header": "Pixel Operator 8 Bold",
+		"path-body": "/assets/fonts/pixel-operator-8",
+		"path-header": "/assets/fonts/pixel-operator-8",
 		"size-base": "16px",
 		"size-global": "14px",
-		"src-body": "/assets/fonts/dogica-pixel.woff2",
-		"src-header": "/assets/fonts/dogica-pixel-bold.woff2",
+		"src-body": "/assets/fonts/pixel-operator-8.woff2",
+		"src-header": "/assets/fonts/pixel-operator-8-bold.woff2",
 		"style-body": "italic",
 		"style-header": false,
 		"transform-body": false,

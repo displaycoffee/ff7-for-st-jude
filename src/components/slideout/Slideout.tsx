@@ -12,6 +12,7 @@ import { slideout } from './scripts/slideout';
 
 /* Components */
 import { Button } from '@/components/forms/Forms';
+import { Icon } from '@/components/icons/Icons';
 import { Overlay } from '@/components/overlay/Overlay';
 
 export const Slideout = (props: SlideoutProps) => {
@@ -71,14 +72,16 @@ export const Slideout = (props: SlideoutProps) => {
 				<div className="slideout-button-fixed gradient-section">
 					<Button
 						className={'slideout-button'}
-						label={`${options.label} >`}
+						label={options.label}
 						onClick={() => setIsOpen(true)}
 						variant={'link'}
 						aria-controls={id}
 						aria-expanded={isOpen}
 						aria-haspopup={'dialog'}
 						aria-label={`Open ${options.label}`}
-					/>
+					>
+						<Icon name={'angle-right'} />
+					</Button>
 				</div>
 			</div>
 
@@ -105,7 +108,7 @@ export const Slideout = (props: SlideoutProps) => {
 						variant={'unstyled'}
 						data-autofocus
 					>
-						x
+						<Icon name={'close'} />
 					</Button>
 				</header>
 

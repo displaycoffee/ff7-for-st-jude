@@ -266,7 +266,7 @@
 		}
 	}
 	.input-color {
-		@include mixins.sizing($forms-input-color-type-size, $forms-input-color-type-size);
+		@include mixins.sizing($forms-input-color-type-size);
 		background-color: $forms-input-color-01;
 		border: 0;
 	}

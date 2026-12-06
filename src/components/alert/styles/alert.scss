@@ -33,13 +33,13 @@
 		}
 		.alert-icon {
 			flex: 0 1 auto;
-			@include mixins.sizing($alert-icon-size, $alert-icon-size);
+			@include mixins.sizing($alert-icon-size);
 			@if $alert-icon-vertical {
 				@include mixins.position($type: relative, $top: $alert-icon-vertical);
 			}
 			color: theme.$color-error-border;
 			svg {
-				@include mixins.sizing(100%, 100%);
+				@include mixins.sizing(100%);
 			}
 		}
 		.alert-message {

@@ -20,12 +20,12 @@
 			"header": { "$value": "'{font.name.header}', '{fallback.name.header}', monospace" }
 		},
 		"name": {
-			"body": { "$value": "Dogica Pixel", "$extensions": { "sass": false } },
-			"header": { "$value": "Dogica Pixel Bold", "$extensions": { "sass": false } }
+			"body": { "$value": "Pixel Operator 8", "$extensions": { "sass": false } },
+			"header": { "$value": "Pixel Operator 8 Bold", "$extensions": { "sass": false } }
 		},
 		"path": {
-			"body": { "$value": "/assets/fonts/dogica-pixel", "$extensions": { "sass": false } },
-			"header": { "$value": "/assets/fonts/dogica-pixel", "$extensions": { "sass": false } }
+			"body": { "$value": "/assets/fonts/pixel-operator-8", "$extensions": { "sass": false } },
+			"header": { "$value": "/assets/fonts/pixel-operator-8", "$extensions": { "sass": false } }
 		},
 		"size": {
 			"$type": "dimension",

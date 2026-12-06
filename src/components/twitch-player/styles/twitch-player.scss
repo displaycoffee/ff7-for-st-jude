@@ -9,10 +9,10 @@
 	// Style block
 
 	.twitch-player {
-		@include mixins.sizing(100%, 100%);
+		@include mixins.sizing(100%);
 		iframe {
 			display: block;
-			@include mixins.sizing(100%, 100%);
+			@include mixins.sizing(100%);
 			border: 0;
 		}
 	}
