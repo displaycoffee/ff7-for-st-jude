@@ -103,7 +103,7 @@
 
 	// Style block
 
-	h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
+	h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5, h6, .h6 {
 		font-family: theme.$font-family-header;
 		font-weight: theme.$font-weight-header;
 		font-style: theme.$font-style-header;
@@ -129,7 +129,7 @@
 	h3, .h3 {
 		font-size: functions.em(16px, rem);
 	}
-	h4, .h4, h5, h6, .h5, .h6 {
+	h4, .h4, h5, .h5, h6, .h6 {
 		font-size: functions.em(14px, rem);
 	}
 

@@ -137,6 +137,8 @@
 		"name-header": "Pixel Operator 8 Bold",
 		"path-body": "/assets/fonts/pixel-operator-8",
 		"path-header": "/assets/fonts/pixel-operator-8",
+		"preload-header": true,
+		"preload-body": true,
 		"size-base": "16px",
 		"size-global": "14px",
 		"src-body": "/assets/fonts/pixel-operator-8.woff2",
