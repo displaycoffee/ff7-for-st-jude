@@ -22,7 +22,7 @@
 		"preview": "vite preview"
 	},
 	"devDependencies": {
-		"@displaycoffee/burmecia": "^2.3.0",
+		"@displaycoffee/burmecia": "^2.4.0",
 		"@iconify-json/lucide": "^1.2.135",
 		"@svgr/core": "^8.1.0",
 		"@svgr/plugin-jsx": "^8.1.0",
