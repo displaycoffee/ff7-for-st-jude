@@ -7,9 +7,9 @@
 //// --------------------------------------------------------------------------
 
 	// Colors
-
-	$alert-color-01: theme.$color-alert-body; // alert font
-	$alert-color-02: theme.$color-alert-link; // alert link
+	
+	$alert-color-01: theme.$color-alert-link; // alert link
+	$alert-color-02: theme.$color-alert-link-hover; // alert link hover
 
 	// Configuration
 	
@@ -30,6 +30,7 @@
 		border-radius: $alert-border-radius;
 		.alert-icon, .alert-message {
 			min-width: 1px;
+			color: theme.$color-error-body;
 		}
 		.alert-icon {
 			flex: 0 1 auto;
@@ -44,10 +45,15 @@
 		}
 		.alert-message {
 			flex: 1 1 0%;
-			color: $alert-color-01;
+			@if $alert-color-01 {
+				a, .a {
+					color: $alert-color-01;
+					text-decoration-color: $alert-color-01;
+				}
+			}
 			@if $alert-color-02 {
 				a, .a {
-					&, &:active, &:hover {
+					&:active, &:hover {
 						color: $alert-color-02;
 						text-decoration-color: $alert-color-02;
 					}

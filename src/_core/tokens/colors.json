@@ -1,8 +1,8 @@
 {
 	"color": {
 		"$type": "color",
-		"alert-body": { "$value": "#111111" },
-		"alert-link": { "$value": "#000000" },
+		"alert-link": { "$value": "#111111" },
+		"alert-link-hover": { "$value": "#000000" },
 		"bg": { "$value": "#111111" },
 		"black": { "$value": "#000000" },
 		"body": { "$value": "#e6e6e6" },
@@ -28,6 +28,7 @@
 		"button-tertiary-border-hover": { "$value": false },
 		"button-tertiary-body-hover": { "$value": "#11e57a" },
 		"error-bg": { "$value": "#fee3e1" },
+		"error-body": { "$value": "#cf0902" },
 		"error-border": { "$value": "#cf0902" },
 		"focus": { "$value": "#11e57a" },
 		"form-field-bg": { "$value": "#fdfdfd" },
@@ -38,6 +39,7 @@
 		"highlight-body": { "$value": "#333333" },
 		"gradient-section-bg": { "$value": "color-mix(in srgb, {color.black} 40%, transparent)" },
 		"info-bg": { "$value": "#c2edfe" },
+		"info-body": { "$value": "#0062d6" },
 		"info-border": { "$value": "#0062d6" },
 		"link": { "$value": "#00e6e6" },
 		"link-hover": { "$value": "#e6e6e6" },
@@ -57,8 +59,10 @@
 		"scrollbar-foreground": { "$value": "#e6e6e6" },
 		"skeleton": { "$value": "#e6e6e6" },
 		"success-bg": { "$value": "#b6ebcb" },
+		"success-body": { "$value": "#007037" },
 		"success-border": { "$value": "#007037" },
 		"warning-bg": { "$value": "#ffe6c8" },
+		"warning-body": { "$value": "#b57900" },
 		"warning-border": { "$value": "#b57900" },
 		"white": { "$value": "#ffffff" }
 	}
